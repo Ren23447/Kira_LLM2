@@ -1,0 +1,14 @@
+# Kira LLM — dependencies
+# Install: pip install -r requirements.txt
+
+# Core ML
+torch>=2.0.0
+
+# Web server
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Environment variable loading
+python-dotenv>=1.0.0
+
+# (ollama_bridge.py uses Python stdlib urllib — no extra package needed)
