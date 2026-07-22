@@ -95,7 +95,13 @@ kira_extractor   = MemoryExtractor(kira_memory)
 kira_consolidator = MemoryConsolidator(kira_memory)
 kira_reflector   = ReflectionEngine(kira_memory)
 kira_learner     = LearningEngine(kira_memory)
-context_builder  = ContextBuilder(kira_memory, kira_personality, kira_emotions)
+context_builder = ContextBuilder(
+    memory_manager=kira_memory,
+    personality_engine=kira_personality,
+    emotion_engine=kira_emotions,
+    reflection_engine=kira_reflector,
+    learning_engine=kira_learner,
+)
 
 # ── Ollama bridge ──────────────────────────────────────────────
 ollama: Optional["OllamaBridge"] = None
